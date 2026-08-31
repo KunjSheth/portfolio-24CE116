@@ -4,9 +4,9 @@ import { Mail, Send, CheckCircle, Info, HelpCircle, Eye, EyeOff } from 'lucide-r
 // Practical 2: Contact component with controlled form input, useState live character count, and visibility toggle
 function Contact() {
   const [formData, setFormData] = useState({
-    name: 'Kunj Sheth',
-    email: '24ce116@charusat.edu.in',
-    subject: 'ITUE301 Portfolio Inquiry',
+    name: '',
+    email: '',
+    subject: '',
     message: ''
   });
 

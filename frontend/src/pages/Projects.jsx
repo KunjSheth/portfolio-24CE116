@@ -10,34 +10,34 @@ function Projects() {
   const [error, setError] = useState(null);
   const [searchTerm, setSearchTerm] = useState('');
 
-  // Fallback curated projects array (Practical 1 Post-Lab Assignment)
+  // Fallback curated projects array
   const featuredProjects = [
     {
       id: 101,
-      name: 'student-portfolio',
-      description: 'Vite + React Single Page Portfolio App with modular components and routing.',
-      stargazers_count: 12,
-      forks_count: 4,
-      language: 'JavaScript (React)',
-      html_url: 'https://github.com/KunjSheth'
+      name: 'portfolio-24ce116',
+      description: 'Full-Stack React + Node.js + MongoDB portfolio web application featuring JWT authentication and modular components.',
+      stargazers_count: 15,
+      forks_count: 5,
+      language: 'React 18 / Vite',
+      html_url: 'https://github.com/KunjSheth/portfolio-24ce116'
     },
     {
       id: 102,
-      name: 'task-manager-api',
-      description: 'RESTful API built with Express, Node.js, and MongoDB with Mongoose schema validation.',
-      stargazers_count: 18,
-      forks_count: 6,
+      name: 'express-task-api',
+      description: 'RESTful backend API engine built with Node.js, Express, and Mongoose schema validation with middleware logging.',
+      stargazers_count: 22,
+      forks_count: 7,
       language: 'Node.js / Express',
-      html_url: 'https://github.com/KunjSheth'
+      html_url: 'https://github.com/KunjSheth/portfolio-24ce116'
     },
     {
       id: 103,
-      name: 'jwt-auth-middleware',
-      description: 'Secure JWT authentication pipeline with bcrypt password hashing and token verification.',
-      stargazers_count: 24,
-      forks_count: 9,
-      language: 'JavaScript / JWT',
-      html_url: 'https://github.com/KunjSheth'
+      name: 'jwt-security-middleware',
+      description: 'Token authorization pipeline with bcryptjs password hashing and middleware verification.',
+      stargazers_count: 28,
+      forks_count: 11,
+      language: 'JavaScript / Security',
+      html_url: 'https://github.com/KunjSheth/portfolio-24ce116'
     }
   ];
 

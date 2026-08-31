@@ -3,28 +3,28 @@ const router = express.Router();
 const mongoose = require('mongoose');
 const Task = require('../models/Task');
 
-// In-memory array fallback for lab environments without active MongoDB service
+// In-memory array fallback for environments without active MongoDB service
 let inMemoryTasks = [
   {
     _id: '1',
-    title: 'Complete Practical 1 (React Components)',
-    description: 'Build Header, About, Skills, and Footer reusable components.',
+    title: 'Setup MongoDB Atlas Cloud Database Cluster',
+    description: 'Configure database connection URI, environment variables, and schema models.',
     completed: true,
     priority: 'high',
-    createdAt: new Date()
+    createdAt: new Date(Date.now() - 86400000 * 2)
   },
   {
     _id: '2',
-    title: 'Complete Practical 2 (React Router & State)',
-    description: 'Implement client-side routing and useState form controls.',
+    title: 'Implement JWT Authentication & Password Hashing',
+    description: 'Secure Express API endpoints using bcryptjs encryption and Bearer tokens.',
     completed: true,
     priority: 'high',
-    createdAt: new Date()
+    createdAt: new Date(Date.now() - 86400000)
   },
   {
     _id: '3',
-    title: 'Complete Practical 6 & 7 (Full-Stack & JWT Auth)',
-    description: 'Connect React frontend with Express backend and Mongoose.',
+    title: 'Design Glassmorphism UI & Analytics Dashboard',
+    description: 'Build responsive React components, live task counters, and interactive modals.',
     completed: false,
     priority: 'medium',
     createdAt: new Date()
